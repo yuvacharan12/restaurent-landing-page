@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="nav-1">
+            <div class="logo">Yuva's Kitchen</div>
+             <ul class="nav-links">
+                <a href="#">
+                <li>Home</li>
+                </a>
+                <a href="#">
+                <li>Menu</li>
+                </a>
+                <a href="#">
+                <li>About</li>
+                </a>
+                <a href="#">
+                <li>Location</li>
+                </a>
+                <a href="#">
+                <li>Contact</li>
+                </a>
+             </ul>
+            </div>
+            <div class="icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+        <div class="hero">
+            <div class="left">
+                <span class="left1">Are You Hungry?</span>
+                <span class="left2">Don't Wait</span>
+                <span class="text">Order Now And Enjoy The Delicious Food</span>
+                <button class="btn">Check out Menu</button>
+            </div>
+            <div class="food" id="food1"></div>
+        
+        </div>
+        <div class="items">
+            <div id="food2"></div>
+            <div id="food3"></div>
+            <div id="food4"></div>
+        </div>
+        <script>
+            let food1 = document.getElementById("food1");
+            let food2 = document.getElementById("food2");
+            let food3 = document.getElementById("food3");
+            let food4 = document.getElementById("food4");
+            food2.addEventListener("click",()=>{
+                food1.style.backgroundImage = "url('./food2.png')";
+            })
+            food3.addEventListener("click",()=>{
+                food1.style.backgroundImage = "url('./food3.png')";
+            })
+            food4.addEventListener("click",()=>{
+                food1.style.backgroundImage = "url('./food4.png')";
+            })
+            
+        </script>
+
+    </div>
+</body>
+</html>
